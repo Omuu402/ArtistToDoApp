@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.artisttodo.app-merged_res-4:/layout_activity_add_edit_task.xml.flat",
+        "source": "com.example.artisttodo.app-main-5:/layout/activity_add_edit_task.xml"
+    },
+    {
+        "merged": "com.example.artisttodo.app-merged_res-4:/layout_item_task.xml.flat",
+        "source": "com.example.artisttodo.app-main-5:/layout/item_task.xml"
+    },
+    {
+        "merged": "com.example.artisttodo.app-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.example.artisttodo.app-main-5:/layout/activity_main.xml"
+    }
+]

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Artist To-Do</string>
+    <string name="add_task">Sketch New Idea</string>
+    <string name="save_task">Save to Sketchbook</string>
+    <string name="task_title">Project Title</string>
+    <string name="task_desc">Creative Description</string>
+    
+    <string name="status_todo">To Do</string>
+    <string name="status_in_progress">Working On It</string>
+    <string name="status_done">Masterpiece</string>
+    
+    <string name="priority_high">High</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_low">Low</string>
+    
+    <string name="no_tasks">Canvas is empty. Add a new project!</string>
+    
+    <string name="action_complete">Mark Complete</string>
+    <string name="action_delete">Erase (Delete)</string>
+</resources>

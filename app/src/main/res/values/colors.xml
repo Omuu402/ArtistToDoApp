@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Sketchbook Theme Colors -->
+    <color name="md_theme_light_primary">#D32F2F</color> <!-- Bold red accent -->
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#FFDAD6</color>
+    <color name="md_theme_light_onPrimaryContainer">#410002</color>
+
+    <color name="md_theme_light_secondary">#006874</color> <!-- Cyan ink -->
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#97F0FF</color>
+    <color name="md_theme_light_onSecondaryContainer">#001F24</color>
+
+    <color name="md_theme_light_background">#FDFCF6</color> <!-- Off-white paper -->
+    <color name="md_theme_light_onBackground">#1B1B1B</color> <!-- Charcoal ink -->
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#1B1B1B</color>
+    
+    <color name="md_theme_light_outline">#807E7B</color>
+    
+    <!-- Status Colors -->
+    <color name="status_todo">#9E9E9E</color>
+    <color name="status_in_progress">#FFB300</color>
+    <color name="status_done">#4CAF50</color>
+</resources>
